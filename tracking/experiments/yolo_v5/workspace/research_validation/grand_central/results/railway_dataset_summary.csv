@@ -1,0 +1,4 @@
+split,partition_start_frame,partition_end_frame,partition_timestamps,available_timestamps,missing_timestamps,valid_windows,excluded_windows,first_target_frame,last_target_frame,high_risk_records,total_zone_targets,high_risk_percentage
+train,0,83980,4200,4200,0,4171,0,580,83980,2544,16684,15.248141932390313
+val,84000,101980,900,900,0,871,0,84580,101980,2130,3484,61.13662456946039
+test,102000,120000,901,641,260,495,377,102580,114940,0,1980,0.0

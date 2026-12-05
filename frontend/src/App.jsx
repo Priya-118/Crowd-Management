@@ -1,3 +1,4 @@
+import ForecastPanel from "./components/ForecastPanel";
 import React, { useState, useEffect, useCallback, useRef } from "react";
 import {
   Users,
@@ -415,7 +416,9 @@ export default function App() {
               {/* Ingest and Quick Test Section */}
               <VideoUploader onRunCreated={handleRunCreated} onRunProcessed={handleRefresh} />
 
-              {/* Middle Grid: 4-Zone Distribution & Crowd Trend Chart */}
+              <ForecastPanel selectedRun={selectedRun} />
+
+{/* Middle Grid: 4-Zone Distribution & Crowd Trend Chart */}
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
                 <div className="lg:col-span-5">
                   <ZoneDistribution

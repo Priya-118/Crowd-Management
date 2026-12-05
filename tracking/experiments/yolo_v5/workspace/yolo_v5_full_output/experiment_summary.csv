@@ -1,0 +1,2 @@
+model,frames_processed,detection_records,average_detections_per_frame,inference_time_seconds,average_inference_fps,overall_processing_time_seconds,confidence_threshold,iou_threshold,image_size
+YOLOv5s,1825,21504,11.78,172.3,10.59,191.91,0.25,0.45,640

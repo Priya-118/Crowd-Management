@@ -25,6 +25,7 @@ def run_detection(
     output_csv_path=CSV_PATH,
     yolov5_dir=YOLOV5_DIR,
     model_path=MODEL_PATH,
+    max_frames=None,
 ):
     """
     Detect people in video frames using YOLOv5 and output both an annotated video
@@ -125,6 +126,8 @@ def run_detection(
             break
 
         frame_number += 1
+        if max_frames is not None and frame_number > max_frames:
+            break
 
         # -------------------------
         # Run YOLOv5
@@ -241,6 +244,12 @@ def parse_args():
     parser.add_argument("--output-csv", default=str(CSV_PATH), help="Path to output CSV")
     parser.add_argument("--yolov5-dir", default=str(YOLOV5_DIR), help="Path to local YOLOv5 repo")
     parser.add_argument("--weights", default=str(MODEL_PATH), help="Path to YOLOv5 model weights")
+    parser.add_argument(
+        "--max-frames",
+        type=int,
+        default=None,
+        help="Maximum number of frames to process"
+    )
     return parser.parse_args()
 
 
@@ -252,4 +261,5 @@ if __name__ == "__main__":
         output_csv_path=args.output_csv,
         yolov5_dir=args.yolov5_dir,
         model_path=args.weights,
+        max_frames=args.max_frames,
     )

@@ -1,0 +1,2 @@
+model,frames,raw_detections,tracked_detections,unique_track_ids,average_tracked_people_per_frame,maximum_tracked_people_per_frame,average_track_length_frames,average_observed_track_seconds,short_tracks_under_30_frames,short_track_percentage,average_track_continuity_percent,detection_retention_percent,tracking_time_seconds,tracking_fps,pipeline_time_seconds
+YOLOv5s,1825,21504,19270,250,10.56,17,77.08,1.29,114,45.6,90.25,89.61,9.03,202.13,20.14

@@ -27,7 +27,7 @@ export default function VideoPlayerPanel({ selectedRun }) {
           <video
             controls
             className="w-full max-h-[380px] rounded-lg shadow-lg"
-            src={api.getVideoStreamUrl(selectedRun.id)}
+            src={selectedRun.id === "b69d0d8d-410d-43b8-9ab9-975365b77e86" ? "/crowd_demo_video.mp4" : api.getVideoStreamUrl(selectedRun.id)}
           >
             Your browser does not support the video tag.
           </video>

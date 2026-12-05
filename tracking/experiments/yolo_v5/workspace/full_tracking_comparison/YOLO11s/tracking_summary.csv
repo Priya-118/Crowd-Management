@@ -1,0 +1,2 @@
+model,frames,raw_detections,tracked_detections,unique_track_ids,average_tracked_people_per_frame,maximum_tracked_people_per_frame,average_track_length_frames,average_observed_track_seconds,short_tracks_under_30_frames,short_track_percentage,average_track_continuity_percent,detection_retention_percent,tracking_time_seconds,tracking_fps,pipeline_time_seconds
+YOLO11s,1825,19646,17895,216,9.81,15,82.85,1.38,106,49.07,87.24,91.09,7.96,229.35,18.66
